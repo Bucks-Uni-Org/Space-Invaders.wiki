@@ -1,9 +1,7 @@
 
-*** Monday 23rd November 2026
-
 # ### Naji Afghan 22511440
 
-This Wiki is to serve as documentation to implementing the Requirement #1 which requires the following: 
+This Wiki is to serve as documentation for implementing Requirement #1 which requires the following: 
 
 1. Include 3 types of Aliens that move side to side. 
 2. Aliens fire at the player at random. 
@@ -15,9 +13,11 @@ To start off with I had a base game of space invaders made by my teammate Salman
 <img width="322" height="272" alt="image" src="https://github.com/user-attachments/assets/017c3953-2f9c-4e72-a9e5-35056003c261" />                                         
 <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/3f03d7e7-0659-4af0-a11a-92411df03a02" />
 
-I then added these 2 extra Aliens into my code, resized them. I renamed the original alien so that the names had the same format (reg, green, yellow). I then edited the Alien class so that there is a formation organised in a way where each Alien type has its own row, so a wave of Aliens consisting of 3 rows. I also implemented a direction variable so the entire wave moves in sync right and left, I implemented a speed variable so that I can change this variable to increase the speed to fulfil one of the requirements. 
+I added these 2 extra Aliens into my code, resized them (Commit 5a54416, October 13). I renamed the original alien so that the names had the same format (reg, green, yellow) (Commit e968b37, October 13). I then edited the Alien class so that there is a formation organised in a way where each Alien type has its own row, so a wave of Aliens consisting of 3 rows. I also implemented a direction variable so the entire wave moves in sync right and left, I implemented a speed variable so that I can change this variable to increase the speed to fulfil one of the requirements (Commit 5d70c23, October 20). 
 
 <img width="542" height="540" alt="image" src="https://github.com/user-attachments/assets/57d1e029-37ec-4950-8402-6f4230cb033a" />
+
+Along my journey of making the game, I tested my code on VScode to see if it worked and I would regularly hit bugs. For example  
 
 
        
