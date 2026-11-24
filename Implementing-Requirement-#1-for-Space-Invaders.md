@@ -17,6 +17,8 @@ I added these 2 extra Aliens into my code, resized them (Commit 5a54416, October
 
 <img width="542" height="540" alt="image" src="https://github.com/user-attachments/assets/57d1e029-37ec-4950-8402-6f4230cb033a" />
 
+### Bugs and Errors during development
+
 Along my journey of making the game, I tested my code on VScode to see if it worked and I would regularly hit bugs. For example, I realised old lines code for movement from the base game was causing my game to crash (Commit 543e5d7, October 20). 
 
 <img width="580" height="655" alt="image" src="https://github.com/user-attachments/assets/f1c803c3-a9d9-4cde-ab93-63c3816478a3" />
