@@ -21,6 +21,9 @@ Along my journey of making the game, I tested my code on VScode to see if it wor
 
 <img width="580" height="655" alt="image" src="https://github.com/user-attachments/assets/f1c803c3-a9d9-4cde-ab93-63c3816478a3" />
 
-       
+Another bug that kept crashing my game was more lines of old code in the Alien class 
+
+<img width="572" height="732" alt="image" src="https://github.com/user-attachments/assets/be0f1241-a130-47d6-a1a2-f94b797082ab" />
+
 
 
