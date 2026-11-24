@@ -10,10 +10,16 @@ This Wiki is to serve as documentation to implementing the Requirement #1 which 
 3. Speed of Aliens movement should increase as they are reduced in number from being shot. 
 
 I created a separate branch for implementing my requirements to then be integrated with my other teammates. 
-To start off with I had a base game of space invaders made by my teammate Salman from foundation year. The game only had 1 type of Alien so I designed 2 more Alien types using [Piskel](https://www.piskelapp.com/), a website that allowed me to draw pixel art for the 2 other Aliens.
+To start off with I had a base game of space invaders made by my teammate Salman from foundation year. The game only had 1 type of Alien so I designed 2 more Alien types using [Piskel](https://www.piskelapp.com/), a website that allowed me to draw pixel art for the 2 other Aliens. I added these new image files into the repository. 
 
 <img width="322" height="272" alt="image" src="https://github.com/user-attachments/assets/017c3953-2f9c-4e72-a9e5-35056003c261" />                                         
 <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/3f03d7e7-0659-4af0-a11a-92411df03a02" />
+
+I then added these 2 extra Aliens into my code, resized them. I renamed the original alien so that the names had the same format (reg, green, yellow). I then edited the Alien class so that there is a formation organised in a way where each Alien type has its own row, so a wave of Aliens consisting of 3 rows. I also implemented a direction variable so the entire wave moves in sync right and left, I implemented a speed variable so that I can change this variable to increase the speed to fulfil one of the requirements. 
+
+<img width="542" height="540" alt="image" src="https://github.com/user-attachments/assets/57d1e029-37ec-4950-8402-6f4230cb033a" />
+
+
        
 
 
