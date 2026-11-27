@@ -23,9 +23,18 @@ Along my journey of making the game, I tested my code on VScode to see if it wor
 
 <img width="580" height="655" alt="image" src="https://github.com/user-attachments/assets/f1c803c3-a9d9-4cde-ab93-63c3816478a3" />
 
-Another bug that kept crashing my game was more lines of old code in the Alien class specifically relating to the update function (Commit 4259377, November 2).  
+Another bug that kept crashing my game was more lines of old code in the Alien class specifically relating to the update functions for Alien and AlienBullet classes. (Commit 4259377, November 2).  
 
 <img width="572" height="732" alt="image" src="https://github.com/user-attachments/assets/be0f1241-a130-47d6-a1a2-f94b797082ab" />
+
+### Moving wave of aliens side to side horizontally
+
+As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. 
+
+<img width="1305" height="798" alt="image" src="https://github.com/user-attachments/assets/4c3d3539-21fc-44b1-872e-9b00612d3492" />
+
+
+
 
 
 
