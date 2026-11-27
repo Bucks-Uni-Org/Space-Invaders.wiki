@@ -7,6 +7,8 @@ This Wiki is to serve as documentation for implementing Requirement #1 which req
 2. Aliens fire at the player at random. 
 3. Speed of Aliens movement should increase as they are reduced in number from being shot. 
 
+Now the implementation of our space invaders game may differ from the original but our solutions still meets the requirements set out in the assignment brief. 
+
 I created a separate branch for implementing my requirements to then be integrated with my other teammates. 
 To start off with I had a base game of space invaders made by my teammate Salman from foundation year. The game only had 1 type of Alien so I designed 2 more Alien types using [Piskel](https://www.piskelapp.com/), a website that allowed me to draw pixel art for the 2 other Aliens. I added these new image files into the repository. 
 
@@ -29,9 +31,19 @@ Another bug that kept crashing my game was more lines of old code in the Alien c
 
 ### Moving wave of aliens side to side horizontally
 
-As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. (Commit c278764). 
+As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. (Commit c278764, November 3). 
 
-<img width="1387" height="796" alt="image" src="https://github.com/user-attachments/assets/d581f930-2206-479e-b8a6-a6cf9d39f164" />
+### Increasing difficulty by adding more projectiles that spread out like shotgun spread.  
+
+I wanted red aliens to fire single projectiles, green aliens to shoot 2 projectiles and yellow aliens shooting 4 projectiles. The reason why I chose this was to make it extra challenging and engaging for the player as opposed to the normal single projectile being randomly fired by any alien. (Commit 4985d9f, November 3). 
+
+### Adding arrows as extra controls
+
+I decided to add arrows as controls so that players who prefer using arrows like myself can play without having to use WASD. Just provides the user with some personal preference over controls.
+
+### Speedup mechanic
+
+Added variables and a conditional statement that would increase the speed of the alien wave as aliens die. 
 
 
 
