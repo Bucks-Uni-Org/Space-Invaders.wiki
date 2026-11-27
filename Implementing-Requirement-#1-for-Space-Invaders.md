@@ -29,9 +29,9 @@ Another bug that kept crashing my game was more lines of old code in the Alien c
 
 ### Moving wave of aliens side to side horizontally
 
-As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. 
+As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. (Commit c278764). 
 
-<img width="1305" height="798" alt="image" src="https://github.com/user-attachments/assets/4c3d3539-21fc-44b1-872e-9b00612d3492" />
+<img width="1387" height="796" alt="image" src="https://github.com/user-attachments/assets/d581f930-2206-479e-b8a6-a6cf9d39f164" />
 
 
 
