@@ -33,6 +33,8 @@ Another bug that kept crashing my game was more lines of old code in the Alien c
 
 As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. (Commit c278764, November 3). 
 
+<img width="876" height="720" alt="image" src="https://github.com/user-attachments/assets/8fa6d1c9-7764-4d4c-809d-6939c3142540" />
+
 ### Increasing difficulty by adding more projectiles that spread out like shotgun spread.  
 
 I wanted red aliens to fire single projectiles, green aliens to shoot 2 projectiles and yellow aliens shooting 4 projectiles. The reason why I chose this was to make it extra challenging and engaging for the player as opposed to the normal single projectile being randomly fired by any alien. (Commit 4985d9f, November 3). 
@@ -43,7 +45,9 @@ I decided to add arrows as controls so that players who prefer using arrows like
 
 ### Speedup mechanic
 
-Added variables and a conditional statement that would increase the speed of the alien wave as aliens die. 
+Added variables and a conditional statement that would increase the speed of the alien wave as aliens die.
+
+In the end when I was happy with my results, I managed the pull and merge requests from my teammates and we merged our solutions into a separate branch. 
 
 
 
