@@ -33,7 +33,7 @@ Another bug that kept crashing my game was more lines of old code in the Alien c
 
 As I was testing the game I realised the wave of aliens weren't moving side to side at the top and instead would entirely disappear when continuously moving to the right and out of the screen. So I implemented a series of conditionals to allow for the aliens to move side to side once they hit the edge of the screen. (Commit c278764, November 3). 
 
-<img width="876" height="720" alt="image" src="https://github.com/user-attachments/assets/8fa6d1c9-7764-4d4c-809d-6939c3142540" />
+<img width="700" height="720" alt="image" src="https://github.com/user-attachments/assets/7560685b-24f8-4d90-a1c8-4123f836e67e" />
 
 ### Increasing difficulty by adding more projectiles that spread out like shotgun spread.  
 
