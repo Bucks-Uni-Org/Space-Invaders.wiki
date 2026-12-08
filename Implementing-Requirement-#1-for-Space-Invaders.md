@@ -15,9 +15,21 @@ To start off with I had a base game of space invaders made by my teammate Salman
 <img width="322" height="272" alt="image" src="https://github.com/user-attachments/assets/017c3953-2f9c-4e72-a9e5-35056003c261" />                                         
 <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/3f03d7e7-0659-4af0-a11a-92411df03a02" />
 
-I added these 2 extra Aliens into my code, resized them (Commit 5a54416, October 13). I renamed the original alien so that the names had the same format (reg, green, yellow) (Commit e968b37, October 13). I then edited the Alien class so that there is a formation organised in a way where each Alien type has its own row, so a wave of Aliens consisting of 3 rows. I also implemented a direction variable so the entire wave moves in sync right and left, I implemented a speed variable so that I can change this variable to increase the speed to fulfil one of the requirements (Commit 5d70c23, October 20). 
+I added these 2 extra Aliens into my code, resized them (Commit 5a54416, October 13). I renamed the original alien so that the names had the same format (reg, green, yellow) (Commit e968b37, October 13). 
+
+I then edited the Alien class by modifying the __init__ constructor to accept a new parameter "alien_type" which is based on an integer (0, 1 or 2) and each alien_type given a specific integer is tied to the images I created for the other Aliens. This creates a formation organised in a way where each Alien type has its own row, so a wave of Aliens consisting of 3 rows. I also implemented a direction variable so the entire wave moves in sync right and left, I implemented a speed variable so that I can change this variable to increase the speed to fulfill one of the requirements (Commit 5d70c23, October 20).
 
 <img width="542" height="540" alt="image" src="https://github.com/user-attachments/assets/57d1e029-37ec-4950-8402-6f4230cb033a" />
+
+### Using Pygame groups
+
+I used a Pygame group called "alien_group" that acts like a list of objects which I can iterate through to update its positions and check for collisions. 
+
+### List comprehensions
+
+Instead of creating a multi line for loop with if statements I created temporary lists (red, greens, yellows) containing only the specific types of aliens currently alive. 
+
+<img width="586" height="241" alt="image" src="https://github.com/user-attachments/assets/d6f31f2c-04ff-4f34-af53-17c8eb323114" />
 
 ### Bugs and Errors during development
 
@@ -37,7 +49,7 @@ As I was testing the game I realised the wave of aliens weren't moving side to s
 
 ### Increasing difficulty by adding more projectiles that spread out like shotgun spread.  
 
-I wanted red aliens to fire single projectiles, green aliens to shoot 2 projectiles and yellow aliens shooting 4 projectiles. The reason why I chose this was to make it extra challenging and engaging for the player as opposed to the normal single projectile being randomly fired by any alien. (Commit 4985d9f, November 3). 
+I wanted red aliens to fire single projectiles, green aliens to shoot 2 projectiles and yellow aliens shooting 4 projectiles. The reason why I chose this was to make it extra challenging and engaging for the player as opposed to the normal single projectile being randomly fired by any alien. (Commit 4985d9f, November 3). The way I implemented this is by expanding the AlienBullet Class to accept speed_y and speed_x instead of just speed, this allows standard straight down projectiles and diagonal projectiles to create the spread shot patterns.
 
 ### Adding arrows as extra controls
 
