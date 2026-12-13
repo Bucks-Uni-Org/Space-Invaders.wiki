@@ -77,7 +77,7 @@ The result shows 13 tests because the screen boundary tests run each side separa
 
 For the failed test, I purposely broke the code to check that the test would catch it, which proved the tests were working as intended.
 
-### Shooting:
+## Shooting:
 
 Continuous shooting was working well in the base code therefore I have continued using it with the new code as it adapted well. When I press space a new bullet object is made from the bullet class and added to a sprite group called bullet_group. The Issue was that the player could fire too many bullets too fast, but I implemented a 400ms cooldown to limit the fire rate so it isn’t spammable. The bullets then delete themselves once they go off the top of the screen.
 
@@ -86,7 +86,7 @@ Continuous shooting was working well in the base code therefore I have continued
 <img width="292" height="74" alt="2" src="https://github.com/user-attachments/assets/f664c749-62f9-4fb8-aab3-a577ae44f31a" />
 
 
-### Collision Detection:
+## Collision Detection:
 
 Collisions were also already implemented in the base code, I had already made every sprite have a rect, which works like a hitbox, and pygame.sprite.spritecollide() checks whether two rects touch.
 
@@ -98,13 +98,13 @@ Collisions were also already implemented in the base code, I had already made ev
 <img width="302" height="61" alt="5" src="https://github.com/user-attachments/assets/2b0344f9-d165-4476-8ab9-60ea489c3fb3" />
 
 
-### Integration:
+## Integration:
 
 At the start of the project we all worked in our own separate branches, Once we all finished our parts we started merging. Naji and Tyler did the first merge and it worked well.
 
 When I tried to merge my branch, GitHub showed merge conflicts. We had all edited some of the same classes, so GitHub couldn’t auto merge. I tried to resolve the issues in the GitHub web editor, but with so many conflicts across the classes it got confusing and kept breaking the code. So I resolved the issues manually, working section by section. After that, the code merged and after testing it was working great.
 
-### Reflection
+## Reflection
 
 Overall the project was great. Building on my previous codebase meant the core features were already working, so I could spend more time polishing the game. Swapping the health bar for hearts also gave the game a cleaner, retro feel.
 
@@ -112,7 +112,7 @@ Learning pytest was new for me, so it had a bit of a learning curve but once I u
 
 Integration was the hardest part. Because I merged all the changes at the end, this resulted in a lot of merge conflicts. Resolving them manually worked, but overall took longer than it should have. Next time I’d merge smaller changes more often and set up tests earlier, so the problems get caught straight away.
 
-### Future Improvements:
+## Future Improvements:
 
 - 2 Player Mode
 - Waves of aliens
