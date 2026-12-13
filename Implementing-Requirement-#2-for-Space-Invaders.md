@@ -10,15 +10,15 @@ I started by using my own codebase from the previous assignment. The old codebas
 
 Previously:
 
-<img width="62" height="58" alt="Screenshot 2026-11-26 101520" src="https://github.com/user-attachments/assets/d0171a34-74a9-4f58-8aa6-92d632d816f8" />
+<img alt="Screenshot 2026-11-26 101520" src="https://github.com/user-attachments/assets/d0171a34-74a9-4f58-8aa6-92d632d816f8" />
 
 
-Shows a health bar underneath player that moved around with the players movements, which could become distracting especially when you want to focus
+Shows a health bar underneath the player that moved around with the players movements, which could become distracting especially when you want to focus
 
 Updated:
 
-<img width="43" height="39" alt="Screenshot 2026-11-26 102034" src="https://github.com/user-attachments/assets/b81d5026-ed72-491a-ad73-497f0cc778cc" />
-<img width="104" height="23" alt="Screenshot 2026-11-26 102051" src="https://github.com/user-attachments/assets/52558550-55b1-446d-8134-c6e0df31d077" />
+<img alt="Screenshot 2026-11-26 102034" src="https://github.com/user-attachments/assets/b81d5026-ed72-491a-ad73-497f0cc778cc" />
+<img alt="Screenshot 2026-11-26 102051" src="https://github.com/user-attachments/assets/52558550-55b1-446d-8134-c6e0df31d077" />
 
 The updated version has changed from the health bar to the hearts, this gives the game a more classic look along with also being at the top of the screen.
 
