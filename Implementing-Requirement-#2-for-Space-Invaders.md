@@ -81,9 +81,9 @@ For the failed test, I purposely broke the code to check that the test would cat
 
 Continuous shooting was working well in the base code therefore I have continued using it with the new code as it adapted well. When I press space a new bullet object is made from the bullet class and added to a sprite group called bullet_group. The Issue was that the player could fire too many bullets too fast, but I implemented a 400ms cooldown to limit the fire rate so it isn’t spammable. The bullets then delete themselves once they go off the top of the screen.
 
-<img width="281" height="169" alt="3" src="https://github.com/user-attachments/assets/1440a52e-5ab0-468d-823d-98357109dd7a" />
-<img width="111" height="53" alt="1" src="https://github.com/user-attachments/assets/183062d5-2276-49fc-ad2e-09a4716b8ad4" />
-<img width="292" height="74" alt="2" src="https://github.com/user-attachments/assets/f664c749-62f9-4fb8-aab3-a577ae44f31a" />
+<img alt="3" src="https://github.com/user-attachments/assets/1440a52e-5ab0-468d-823d-98357109dd7a" />
+<img alt="1" src="https://github.com/user-attachments/assets/183062d5-2276-49fc-ad2e-09a4716b8ad4" />
+<img alt="2" src="https://github.com/user-attachments/assets/f664c749-62f9-4fb8-aab3-a577ae44f31a" />
 
 
 ## Collision Detection:
@@ -94,8 +94,8 @@ Collisions were also already implemented in the base code, I had already made ev
 - If my bullet hits the boss, it loses 1HP
 - if an alien’s bullet hits me, I lose a life and go back to the start.
 
-<img width="302" height="92" alt="4" src="https://github.com/user-attachments/assets/ab0cd596-02d8-4c60-b74e-48356b28eaeb" />
-<img width="302" height="61" alt="5" src="https://github.com/user-attachments/assets/2b0344f9-d165-4476-8ab9-60ea489c3fb3" />
+<img alt="4" src="https://github.com/user-attachments/assets/ab0cd596-02d8-4c60-b74e-48356b28eaeb" />
+<img alt="5" src="https://github.com/user-attachments/assets/2b0344f9-d165-4476-8ab9-60ea489c3fb3" />
 
 
 ## Integration:
