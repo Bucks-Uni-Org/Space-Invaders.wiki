@@ -30,7 +30,7 @@ Overall this update gave the game a small but clean retro look.
 
 Added respawn at start point after the player gets hit, This is better for the functionality of the game. Along with the respawn I added an invincibility ring around the player after he gets hit. This is because as the bullets are shot at random, there is a chance for the player to get hit even if staying still.
 
-## Testing-
+## Testing:
 
 For my game testing I used pytest automation.
 
@@ -77,7 +77,7 @@ The result shows 13 tests because the screen boundary tests run each side separa
 
 For the failed test, I purposely broke the code to check that the test would catch it, which proved the tests were working as intended.
 
-### Shooting-
+### Shooting:
 
 Continuous shooting was working well in the base code therefore I have continued using it with the new code as it adapted well. When I press space a new bullet object is made from the bullet class and added to a sprite group called bullet_group. The Issue was that the player could fire too many bullets too fast, but I implemented a 400ms cooldown to limit the fire rate so it isn’t spammable. The bullets then delete themselves once they go off the top of the screen.
 
@@ -86,7 +86,7 @@ Continuous shooting was working well in the base code therefore I have continued
 <img width="292" height="74" alt="2" src="https://github.com/user-attachments/assets/f664c749-62f9-4fb8-aab3-a577ae44f31a" />
 
 
-### Collision Detection-
+### Collision Detection:
 
 Collisions were also already implemented in the base code, I had already made every sprite have a rect, which works like a hitbox, and pygame.sprite.spritecollide() checks whether two rects touch.
 
